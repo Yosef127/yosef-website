@@ -1,7 +1,6 @@
-// Display the current year in the footer.
+
 document.getElementById("year").textContent = new Date().getFullYear();
 
-// Open and close the mobile navigation menu.
 const menuToggle = document.getElementById("menuToggle");
 const navLinks = document.getElementById("navLinks");
 menuToggle.addEventListener("click", function () {
@@ -17,7 +16,6 @@ navLinks.querySelectorAll("a").forEach(function (link) {
   });
 });
 
-// Switch between light and dark themes.
 const themeToggle = document.getElementById("themeToggle");
 themeToggle.addEventListener("click", function () {
   document.body.classList.toggle("dark");
@@ -26,7 +24,6 @@ themeToggle.addEventListener("click", function () {
   themeToggle.setAttribute("aria-label", dark ? "Switch to light theme" : "Switch to dark theme");
 });
 
-// Filter project cards.
 const filterButtons = document.querySelectorAll(".filter-button");
 const projectCards = document.querySelectorAll(".project-card");
 filterButtons.forEach(function (button) {
@@ -41,7 +38,6 @@ filterButtons.forEach(function (button) {
   });
 });
 
-// Validate the contact form in the browser. This demo does not send messages.
 const contactForm = document.getElementById("contactForm");
 const formStatus = document.getElementById("formStatus");
 contactForm.addEventListener("submit", function (event) {
